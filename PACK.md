@@ -4,7 +4,7 @@ url: https://datahub.io/core/potato-production
 image: chart.png
 alt: Line chart of potatoes harvested in Poland, India and China, 1961 to 2024. Poland falls from 45 million tonnes to 6 million. India reaches 57 million and China 95 million. Source, FAO.
 utm_campaign: potato_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: potato-production

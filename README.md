@@ -2,9 +2,9 @@ In 1961 Poland grew almost three times as many potatoes as China and India put t
 
 ## What stands out
 
-- **Poland gave up its potatoes.** Its harvest fell from 45 million tonnes in 1961 to 6 million in 2024.
+- **Poland gave up its potatoes.** Its harvest fell from 45 million tonnes in 1961 to 6 million in 2024, and nine tenths of its potato land is gone.
 - **China and India now grow four in ten of the world's potatoes,** 150 million tonnes between them.
-- **The Soviet Union once grew almost a third of the world's potatoes.** Russia now grows one in 20.
+- **The Soviet Union once grew almost a third of the world's potatoes.** Russia now grows one in 20, fewer than Ukraine.
 - **Ireland grows a sixth of the potatoes it did in 1961:** 370,000 tonnes against more than 2 million.
 
 ## Data
@@ -14,7 +14,7 @@ In 1961 Poland grew almost three times as many potatoes as China and India put t
 
 ## Caveats
 
-- **China's figures are FAO estimates.** So are some others: the status columns say which.
+- **China's latest figures are FAO estimates.** So are some others: the status columns say which.
 - **The Soviet Union appears until 1991,** then its former republics one by one.
 - **The file runs to 2024.** FAO publishes each year's figures about a year later.
 

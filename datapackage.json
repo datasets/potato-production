@@ -605,7 +605,7 @@
               },
               "color": {
                 "condition": {
-                  "test": "datum.country == 'India'",
+                  "test": "datum.country == 'India' || datum.country == 'China, mainland'",
                   "value": "#111827"
                 },
                 "value": "#c9ced6"
